@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>OPTIONS</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500&family=Playfair+Display:wght@700&family=Bebas+Neue&family=Permanent+Marker&display=swap" rel="stylesheet">
+
+<style>
+
+button{
+		position: fixed;
+    top: 20px;
+    left: 20px;
+    background: transparent;
+    border: none;
+    color: #black;
+    font-size: 20px;
+	}
+
+body{
+    margin: 0;
+    height: 100vh;
+    background: url("2.png") no-repeat center center/cover;
+}
+
+/* GRID BOXES */
+.menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-gap: 40px;
+    padding: 80px;
+}
+
+/* CLICKABLE BOX */
+.card {
+    width: 650px;
+    height: 300px;
+    background: rgba(255,255,255,0.5);
+    text-decoration: none;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px;
+    transition: 0.2s ease;
+	border-radius:60px;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* TEXT */
+h1, h2, h3, h4 {
+    margin: 0;
+}
+
+/* STYLES */
+.bubbly { font-family: 'Fredoka', sans-serif; font-size: 90px; color: #669de6; text-shadow:
+        -2px -2px 0 white,
+         2px -2px 0 white,
+        -2px  2px 0 white,
+         2px  2px 0 black; }
+.preppy { font-family: 'Bebas Neue', sans-serif; font-size: 110px; color: #d77cb8; text-shadow:
+        -2px -2px 0 white,
+         2px -2px 0 white,
+        -2px  2px 0 white,
+         2px  2px 0 white; }
+.serif { font-family: 'Playfair Display', serif; font-size: 80px; color: #373a6d; text-shadow:
+        -2px -2px 0 white,
+         2px -2px 0 white,
+        -2px  2px 0 black,
+         2px  2px 0 black; }
+.punk { font-family: 'Permanent Marker', cursive; font-size: 90px; color: #603375; text-shadow:
+        -2px -2px 0 white,
+         2px -2px 0 white,
+        -2px  2px 0 white,
+         2px  2px 0 black; }
+
+/* IMAGES INSIDE CARDS */
+.card img {
+    width: 300px;
+    height: auto;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="menu">
+
+    <a class="card" href="tutor.html">
+        <h1 class="bubbly">TUTOR</h1>
+        <img src="c.png">
+    </a>
+
+    <a class="card" href="cheer.html">
+        <h2 class="preppy">CHEER</h2>
+        <img src="b.png">
+    </a>
+
+    <a class="card" href="normal.html">
+        <h3 class="serif">GENERAL</h3>
+        <img src="a.png">
+    </a>
+
+    <a class="card" href="punk.html">
+        <h4 class="punk">PUNK</h4>
+        <img src="d.png">
+    </a>
+
+</div>
+
+<a href="gojoau.html">
+<button><<</button>
+</a>
+
+</body>
+</html>
